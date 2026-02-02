@@ -339,6 +339,7 @@ GameObject:
   - component: {fileID: 1389762156}
   - component: {fileID: 1389762155}
   - component: {fileID: 1389762157}
+  - component: {fileID: 1389762158}
   m_Layer: 0
   m_Name: Short-Lazer-Ship
   m_TagString: Untagged
@@ -433,6 +434,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b21e836242b0a254380dca6972ac17e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!114 &1389762158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1389762154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4454bd03d7ea8a459708cc147dba885, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerShooting
+  weaponPower: 1
+  maxweaponPower: 5
+  bulletPrefabs: {fileID: 7683390318104008084, guid: 4244fb9a47cbbf34c92c669fdb4780ee,
+    type: 3}
+  shootingInterval: 0.2
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

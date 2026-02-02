@@ -60,6 +60,7 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.3.2f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\EnemyHealth.cs" />
     <Compile Include="Assets\Scenes\Space Shooter Template FREE\Scripts\Enemy.cs" />
     <Compile Include="Assets\Scenes\Space Shooter Template FREE\Scripts\PoolingController.cs" />
     <Compile Include="Assets\Scenes\Space Shooter Template FREE\Scripts\Player.cs" />

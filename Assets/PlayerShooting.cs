@@ -8,7 +8,8 @@ public class PlayerShooting : MonoBehaviour
     public int maxweaponPower = 5;
 
     public GameObject bulletPrefabs;
-    public float shootingInterval = 0.2f;
+    public float shootingInterval = 0.1f;
+    public Vector3 bulletOffset;
     private float lastBulletTime;
 
     void Awake()
@@ -32,7 +33,7 @@ public class PlayerShooting : MonoBehaviour
     {
         if (bulletPrefabs != null)
         {
-            Instantiate(bulletPrefabs, transform.position, transform.rotation);
+            Instantiate(bulletPrefabs, transform.position + bulletOffset, transform.rotation);
         }
     }
 }
